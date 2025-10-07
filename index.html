@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Resume Grid Layout</title>
+    <style>
+      .container {
+        display: grid;
+        grid-template-areas:
+          "character character foto info"
+          "skill skill foto certificate"
+          "section who education experience"
+          "it it_who it_education it_experience"
+          "automobile auto_who auto_education auto_experience"
+          "pastoral pastoral_who pastoral_education pastoral_experience";
+        grid-template-columns: 120px 250px 350px 1fr;
+        grid-template-rows: 200px 300px 55px 1fr 1fr 1fr;
+        grid-gap: 5px;
+        height: 100vh;
+      }
+      .container > div {
+        border: 1px solid #000;
+        padding: 20px;
+      }
+
+      .character {
+        grid-area: character;
+      }
+      .skill {
+        grid-area: skill;
+      }
+      .foto {
+        grid-area: foto;
+      }
+      .info {
+        grid-area: info;
+      }
+      .certificate {
+        grid-area: certificate;
+      }
+      .section {
+        grid-area: section;
+      }
+
+      .who {
+        grid-area: who;
+      }
+      .education {
+        grid-area: education;
+      }
+      .experience {
+        grid-area: experience;
+      }
+      .it {
+        grid-area: it;
+        background-color: aquamarine;
+      }
+      .it_who {
+        grid-area: it_who;
+        background-color: aquamarine;
+      }
+      .it_education {
+        grid-area: it_education;
+        background-color: aquamarine;
+      }
+      .it_experience {
+        grid-area: it_experience;
+        background-color: aquamarine;
+      }
+      .automobile {
+        grid-area: automobile;
+        background-color: rgb(116, 223, 148);
+      }
+      .auto_who {
+        grid-area: auto_who;
+        background-color: rgb(116, 223, 148);
+      }
+      .auto_education {
+        grid-area: auto_education;
+        background-color: rgb(116, 223, 148);
+      }
+      .auto_experience {
+        grid-area: auto_experience;
+        background-color: rgb(116, 223, 148);
+      }
+      .pastoral {
+        grid-area: pastoral;
+        background-color: rgb(79, 123, 75);
+      }
+      .pastoral_who {
+        grid-area: pastoral_who;
+        background-color: rgb(79, 123, 75);
+      }
+      .pastoral_education {
+        grid-area: pastoral_education;
+        background-color: rgb(79, 123, 75);
+      }
+      .pastoral_experience {
+        grid-area: pastoral_experience;
+        background-color: rgb(79, 123, 75);
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="character">
+        <h3>Character</h3>
+        <li>항상 새로움을 추구하며 변화의 최첨단에 서다</li>
+        <li>끊임없는 자기계발로 전문성을 추구</li>
+        <li>적극적인 사고로 문제를 해결</li>
+      </div>
+      <div class="skill">
+        <h3>Skill Set</h3>
+        <ul>
+        <li>Server Administrator</li>
+        <li>Web Developer</li>
+        <li>Network Engineer</li>
+        <li>시니어 스마트폰 강사</li>
+        <li>Automobile Engineer</li>
+        <li>Pastoral Care</li>
+        </ul>
+      </div>
+      <div class="foto">
+        <img src="riding.jpg" width="300" alt="riding" />
+      </div>
+      <div class="info">
+        Name: John InKwang Sur<br />
+        Email: <br />inkwang@gmail.com<br />
+        mitco7@naver.com<br />
+        Phone: <br />1-416-953-2234<br />
+        82-31-782-2695<br />
+        82-10-8430-8972
+      </div>
+      <div class="certificate">
+        <h3>Certificate</h3>
+        <ul>
+          <li>RHCSA</li>
+          <li>RHCE</li>
+          <li>Diplom Engineer</li>
+          <li>Master of Divinity</li>
+          <li>자동차 검사 1급</li>
+          <li>자동차 정비 2급</li>
+          <li>자동차 기관 2급</li>
+          <li>자동차 전기 2급</li>
+          <li>1종 대형 Bus</li>
+        </ul>
+      </div>
+      <div class="section">Section</div>
+      <div class="who">Who I am</div>
+      <div class="education">Education</div>
+      <div class="experience">Experience</div>
+      <div class="it">IT</div>
+      <div class="it_who">
+        <ul>
+          <li>RHCSA</li>
+          RedHat Certified System Administrator
+          <li>RHCE</li>
+          RedHat Certified Engineer
+        </ul>
+      </div>
+      <div class="it_education">
+        <ul>
+          <li>Redhat Academy</li>
+          Red Hat Certified System Administrator Rapid Track course
+          <li>SpartaCordingClub</li>
+          Web Developer course
+        </ul>
+      </div>
+      <div class="it_experience">
+        <ul>
+          <li>Toronto CBS 방송국</li>
+          시스템 관리자 (System Administrator)
+          <li>LPC IT</li>
+          Web 개발자 (Web Developer)<br />
+          Network 엔지니어 (Network Engineer)
+          <li>LPC Senior College</li>
+          시니어 스마트폰 강사 (Smartphone Instructor)
+        </ul>
+      </div>
+      <div class="automobile">자동차</div>
+      <div class="auto_who">
+        <ul>
+          <li>자동차 설계 수석연구원</li>
+          <li>Diplom Engineer</li>
+          <li>자동차 구조학 강사</li>
+        </ul>
+      </div>
+      <div class="auto_education">
+        <ul>
+          <li>독일 Berlin 공대</li>
+          자동차공학 석사 (Diplom Engineer in Automotive Engineering)
+        </ul>
+      </div>
+      <div class="auto_experience">
+        <ul>
+          <li>현대정공 연구소</li>
+          자동차 설계 수석연구원 (Senior Researcher in Automotive Design)
+          <li>독일 Volkswagen Karman</li>
+          기술자 (Engineer)
+          <li>명지대학교, 경원대학교</li>
+          자동차 구조, 법규, 정비 강의
+          <li>육군 정비창 기술학교</li>
+          자동차 구조학 강사 (Instructor in Automotive Structure)
+        </ul>
+      </div>
+      <div class="pastoral">목회</div>
+      <div class="pastoral_who">
+        <ul>
+          <li>선교사</li>
+          <li>목사</li>
+          <li>IEA 회원</li>
+        </ul>
+      </div>
+      <div class="pastoral_education">
+        <ul>
+          <li>미국 Midwest University</li>
+          목회학 석사 (Master of Divinity)
+        </ul>
+      </div>
+      <div class="pastoral_experience">
+        <ul>
+          <li>LPC 토론토 큰빛 교회</li>
+          CoffeeBrake 성경강해 강사 (Bible Study Instructor)<br />
+          옥빌 지역 담당 목회 (주 5회 새벽기도 설교)<br />
+          Senior 담당 목회 (Senior College Ministry)<br />
+          <li>선교사역지</li>
+          아프카니스탄, 중국 라바족, 필리핀<br />
+          쿠바, 도미니카, 아이티<br />
+        </ul>
+      </div>
+    </div>
+  </body>
+</html>
